@@ -1,0 +1,43 @@
+# CUSTOMER DATA CLEANING LOG
+
+**Project Name:** Customer Data Cleaning  
+**Dataset:** Messy Customers 1000  
+**Tool Used:** Microsoft Excel & Power Query
+
+## 1. Data Cleaning Activities
+
+| Column | Issue Identified | Action Taken |
+|---|---|---|
+| First Name | Inconsistent capitalization | Converted to Proper Case |
+| Last Name | Inconsistent capitalization | Converted to Proper Case |
+| Email | Uppercase/lowercase inconsistency | Converted to lowercase |
+| Email | Extra spaces | Removed extra spaces |
+| Email | Missing values | Retained as null |
+| Phone | Inconsistent phone formats | Standardized phone format |
+| City | Inconsistent capitalization | Standardized capitalization |
+| Region | Inconsistent capitalization | Converted to uppercase |
+| Signup Date | Date format inconsistency | Standardized date format |
+| Total Orders | Missing values | Retained as null |
+| Total Spent | Missing values | Retained as null |
+| Customer ID | Duplicate check | Checked for duplicate IDs |
+
+## 2. Missing Value Handling
+
+- Email: Missing values were retained as null because no verified reference source was available.
+- Total Orders: Missing values were retained as null because transaction history was unavailable.
+- Total Spent: Missing values were retained as null because transaction history was unavailable.
+
+## 3. Duplicate Handling
+
+Customer IDs were checked for duplicates. No duplicate Customer IDs were found in the final dataset.
+
+## 4. Important Decisions
+
+- No missing email addresses were guessed or generated.
+- Missing numerical values were not replaced with zero or average.
+- Original dataset was preserved separately.
+- Cleaning operations were performed using Power Query.
+
+## 5. Conclusion
+
+The dataset was cleaned by addressing formatting inconsistencies, checking duplicate records, and reviewing missing values while preserving the original data and avoiding unsupported assumptions.
