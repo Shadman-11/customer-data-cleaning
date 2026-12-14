@@ -26,8 +26,7 @@ Missing values were retained when no verified reference data was available. No u
 - `Raw_Data/` – Original dataset (use anonymized data).
 - `Cleaned_Data/` – Cleaned dataset.
 - `Documentation/` – Cleaning log and project documentation.
-- `Screenshots/` – Before and after screenshots.
-
+  
 ## Outcome
 A more consistent and structured customer dataset prepared for further analysis.
 
