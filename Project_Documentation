@@ -1,0 +1,86 @@
+# CUSTOMER DATA CLEANING PROJECT
+
+## 1. Project Overview
+
+This project focuses on cleaning and preparing a messy customer dataset using Microsoft Excel and Power Query.
+
+The main objective was to identify data quality issues, standardize inconsistent information, handle missing values, and prepare a more reliable dataset for further analysis.
+
+## 2. Tools Used
+
+- Microsoft Excel
+- Power Query
+
+## 3. Dataset Information
+
+**Dataset Name:** Messy Customers 1000
+
+**Data Type:** Customer Information
+
+**Main Columns:**
+- Customer ID
+- First Name
+- Last Name
+- Email
+- Phone
+- City
+- Region
+- Signup Date
+- Signup Year
+- Total Orders
+- Total Spent
+- Notes
+
+## 4. Cleaning Process
+
+### A. Name Cleaning
+- Standardized first and last names.
+- Corrected inconsistent capitalization.
+
+### B. Email Cleaning
+- Converted email addresses to lowercase.
+- Removed unnecessary spaces.
+- Retained missing email values as null because no verified source was available.
+
+### C. Phone Cleaning
+- Removed unnecessary characters.
+- Standardized phone number formatting.
+- Checked phone number length.
+- Prepared phone numbers as text values.
+
+### D. Location Cleaning
+- Standardized city capitalization.
+- Converted region abbreviations to uppercase.
+
+### E. Date Cleaning
+- Standardized date formatting.
+- Checked consistency between signup date and signup year.
+
+### F. Missing Value Handling
+- Reviewed missing values in Email, Total Orders, and Total Spent.
+- Retained missing values where verified information was unavailable.
+
+### G. Duplicate Checking
+- Checked duplicate Customer IDs.
+- Checked duplicate full records.
+
+## 5. Data Validation
+
+The final dataset was reviewed for:
+- Duplicate Customer IDs.
+- Missing values.
+- Consistent formatting.
+- Appropriate data types.
+- Date and year consistency.
+
+## 6. Project Outcome
+
+The project produced a cleaned customer dataset with improved consistency and formatting.
+
+The cleaned dataset can be used for further data analysis, reporting, and visualization.
+
+## 7. Conclusion
+
+This project provided practical experience in data cleaning, missing value handling, duplicate checking, data standardization, and Power Query operations.
+
+**Tools:** Microsoft Excel and Power Query.
